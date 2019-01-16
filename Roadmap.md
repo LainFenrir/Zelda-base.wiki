@@ -1,7 +1,7 @@
 ## Sprint 1
 
+
 - [x] Basic movement
-	- [x] Animation(Idle/Walking)
 	- [x] Idle/Walking
 	- [x] Dash
 - [x] State Machine (Enum)
@@ -22,6 +22,12 @@
 	- [x] sword hit box
 	- [ ] Dont let attack when holding an item
 	- [ ] break pots
+- [ ] Animations
+  - [x] normal attack animation 
+  - [x] Idle
+  - [x] Walking
+  - [x] Holding Item
+  - [ ] Throw
 - [ ] Health System
 	- [ ] do damage
 	- [ ] take damage
@@ -67,4 +73,3 @@
 - [ ] Inventory System
   - [ ] use item
   - [ ] select item
-
