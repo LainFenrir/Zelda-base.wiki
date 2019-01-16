@@ -1,0 +1,70 @@
+## Sprint 1
+
+- [x] Basic movement
+	- [x] Animation(Idle/Walking)
+	- [x] Idle/Walking
+	- [x] Dash
+- [x] State Machine (Enum)
+- [x] Fix Animation Attack
+- [x] Changed State Machine (StateMachineBehaviour)
+- [ ] Interaction
+  - [x] stop player when interacting
+  - [x] interact only when facing object
+  - [x] hold item
+  - [ ] throw item
+  - [ ] Dont let interact when holding item
+  - [ ] Objects to Interact
+    - [x] sings
+    - [x] pots
+    - [ ] chest
+    - [ ] drop items
+- [ ] Attack
+	- [x] sword hit box
+	- [ ] Dont let attack when holding an item
+	- [ ] break pots
+- [ ] Health System
+	- [ ] do damage
+	- [ ] take damage
+	- [ ] recover health
+	- [ ] die
+- [ ]  Drop item system
+	- [ ] drop item chance
+	- [ ] drop item	
+- [ ] Organize layers,tags and sorting layers 
+	
+## Sprint 2
+
+- [ ] Tilemap
+	- [ ] Collisions
+	- [ ] Edge Jumps
+	- [ ] Falling
+	- [ ] push/pull objects
+- [ ] Camera System
+	- [ ] Camera Transition 	 
+- [ ] Room System
+	- [ ] Teleport to new Areas 
+	- [ ] Room names
+	- [ ] Save Position
+- [ ] Movement
+	- [ ] Swiming
+- [ ]  Enemies
+	- [ ] Chase
+	- [ ] Patrol
+	- [ ] Attack
+- [ ] Npc
+	- [ ] Interact
+	- [ ] Talk
+- [ ] Dialog System
+	- [ ] Multiple language suppport
+	- [ ] Json dialog files 
+- [ ] UI System
+	- [ ] Health
+	- [ ] Items	 
+	- [ ] Inventory
+
+
+## Sprint 3
+- [ ] Inventory System
+  - [ ] use item
+  - [ ] select item
+
