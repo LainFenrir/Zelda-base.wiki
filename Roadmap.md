@@ -1,4 +1,3 @@
-#Roadmap
 This is my todo list for the project, it's separated in sprints for easier organization and more focus on the important features. As the project will go this will change too. 
 
 ## Sprint 1
