@@ -1,5 +1,7 @@
-## Sprint 1
+#Roadmap
+This is my todo list for the project, it's separated in sprints for easier organization and more focus on the important features. As the project will go this will change too. 
 
+## Sprint 1
 
 - [x] Basic movement
 	- [x] Idle/Walking
@@ -11,8 +13,10 @@
   - [x] stop player when interacting
   - [x] interact only when facing object
   - [x] hold item
-  - [ ] throw item
-  - [ ] Dont let interact when holding item
+  - [x] throw item
+  - [x] Break item during throw
+  - [x] Break Item if collides
+  - [x] change direction of ThrowDistance
   - [ ] Objects to Interact
     - [x] sings
     - [x] pots
@@ -20,14 +24,14 @@
     - [ ] drop items
 - [ ] Attack
 	- [x] sword hit box
-	- [ ] Dont let attack when holding an item
+	- [x] Attack button throw item when holding it
 	- [ ] break pots
-- [ ] Animations
+- [x] Animations
   - [x] normal attack animation 
   - [x] Idle
   - [x] Walking
   - [x] Holding Item
-  - [ ] Throw
+  - [x] Throw
 - [ ] Health System
 	- [ ] do damage
 	- [ ] take damage
@@ -73,3 +77,4 @@
 - [ ] Inventory System
   - [ ] use item
   - [ ] select item
+
