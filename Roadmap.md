@@ -19,12 +19,12 @@ This is my todo list for the project, it's separated in sprints for easier organ
   - [ ] Objects to Interact
     - [x] sings
     - [x] pots
-    - [ ] chest
+    - [x] chest
     - [ ] drop items
-- [ ] Attack
+- [x] Attack
 	- [x] sword hit box
 	- [x] Attack button throw item when holding it
-	- [ ] break pots
+	- [x] break pots
 - [x] Animations
   - [x] normal attack animation 
   - [x] Idle
@@ -36,9 +36,6 @@ This is my todo list for the project, it's separated in sprints for easier organ
 	- [ ] take damage
 	- [ ] recover health
 	- [ ] die
-- [ ]  Drop item system
-	- [ ] drop item chance
-	- [ ] drop item	
 - [ ] Organize layers,tags and sorting layers 
 	
 ## Sprint 2
@@ -76,4 +73,9 @@ This is my todo list for the project, it's separated in sprints for easier organ
 - [ ] Inventory System
   - [ ] use item
   - [ ] select item
-
+- [ ] Make the Item scripts better
+- [ ] Make non breakable behaviour for throwing objects
+- [ ] make throw stop the player (StateMachineBehaviour)
+- [ ]  Drop item system
+	- [ ] drop item chance
+	- [ ] drop item	
